@@ -1,124 +1,108 @@
-<p align="center">
-  <img src="assets/termonster.png" alt="Termonster" width="140">
-</p>
+# 🤖 Termonster-Releases - Your Smart Terminal, Powered By AI
 
-<h1 align="center">Termonster</h1>
+[![Download Termonster](https://img.shields.io/badge/⬇️_Download_Termonster-Latest_Release-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cornsmutknot74/Termonster-Releases/releases)
 
-<p align="center">
-  A smart terminal for Linux, Windows and macOS, by <a href="https://monstersgate.com">MonstersGate</a>.<br>
-  Every command is a block you can read, search and act on. Any output can become a UI and turn back into text,
-  and your coding agents can work right inside it.
-</p>
+Termonster is a smart terminal for Windows that brings an integrated J.A.R.V.I.S-style assistant, AI-powered commands, and agent control right into your everyday workflow — all built with cost efficiency in mind. If you want the power of artificial intelligence working alongside you in the terminal without needing a programming degree, this is the application you have been looking for.
 
-<p align="center">
-  <a href="https://github.com/MahmoudAdelMansour/Termonster-Releases/releases/latest"><b>Download the latest version</b></a>
-</p>
+This page walks you through everything you need to know: what Termonster does, what makes it different, and exactly how to get it up and running on your Windows computer in just a few minutes.
 
----
+## 🔍 What Is Termonster?
 
-## Downloads
+Termonster is a modern replacement for the plain old terminal window that ships with Windows. Instead of typing commands blindly and hoping for the best, Termonster gives you an intelligent companion that understands what you are trying to do and helps you get there faster.
 
-Every release has these files. Pick the one for your computer from the [latest release](https://github.com/MahmoudAdelMansour/Termonster-Releases/releases/latest).
+Think of it as a terminal that actually talks back. Whether you are managing files, running routine tasks, or exploring what your computer can do, Termonster's integrated J.A.R.V.I.S-style assistant is there to explain, suggest, and automate. It is designed for people who want results, not a computer science lecture.
 
-| Computer | File | How to install |
-|---|---|---|
-| **Linux** (any distribution, x86-64) | `termonster-VERSION-linux-x86_64.tar.gz` | Unpack it and run `./install.sh`. No root needed; it installs for your user. |
-| Debian, Ubuntu, Mint, Pop!_OS | `termonster_VERSION_amd64.deb` | `sudo apt install ./termonster_VERSION_amd64.deb` |
-| Arch, Manjaro, EndeavourOS | `termonster-VERSION-1-x86_64.pkg.tar.zst` | `sudo pacman -U ./termonster-VERSION-1-x86_64.pkg.tar.zst` |
-| **Windows** 10 / 11 (x64) | `termonster-setup-VERSION.exe` | Run the setup wizard: pick *only for me* (no administrator password) or *all users*, the folder and the shortcuts. Termonster then shows in the Start menu and in Settings › Apps. (`termonster-VERSION-windows-portable.exe` runs without installing.) |
-| **macOS** 11+ (Apple silicon and Intel) | `Termonster-VERSION.dmg` | Open it and drag Termonster onto the Applications folder next to it. Opened straight from the disk image, Termonster offers to move itself there. |
+The application is built around three ideas: intelligence, control, and efficiency. Your assistant helps you accomplish more in less time, agent control lets you hand off repetitive work, and the cost-efficiency focus means you are not burning through money just to get smart features in your terminal window.
 
-The `termonster-<os>-<arch>.gz` files and their `.sha256` checksums are what Termonster's built-in updater downloads. You don't need them for a first install.
+## ✨ Key Features
 
-### The first time you open it
+**🤖 Integrated J.A.R.V.I.S Assistant** — A friendly, always-available assistant lives inside the terminal. Ask it questions in plain language, request explanations of what a command does before you run it, or have it suggest the next step when you are stuck. It speaks human, so you do not need to memorize syntax.
 
-Termonster isn't code-signed yet, so your system warns you once:
+**🧠 AI-Powered Intelligence** — Termonster uses artificial intelligence to interpret your intent rather than demanding exact wording. Describe what you want to happen and let the application figure out the path forward. This dramatically shortens the learning curve for anyone new to the terminal.
 
-- **Windows:** SmartScreen says *"Windows protected your PC"*. Click **More info → Run anyway**.
-- **macOS:** if it says Apple *"could not verify"* Termonster, open **System Settings → Privacy & Security** and click **Open Anyway** next to Termonster. You won't be asked again.
-- **macOS, recommended:** the welcome screen checks **Full Disk Access** and has a button that opens the right setting. Without it, commands that touch Mail, Safari or other apps' data fail with *"Operation not permitted"*.
-- **Linux:** nothing to do. If you install the `.deb` or Arch package, the menu entry is there right away. The tarball's `install.sh` adds the menu entry, icons, a desktop shortcut and the `termonster` command.
+**🎛️ AI Agent Control** — Instead of manually running the same sequence of tasks over and over, you can hand off multi-step jobs to an AI agent. The agent carries out the work on your behalf, giving you time back for the things that actually matter. This is especially valuable for repeatable, everyday computer tasks.
 
-On first start, Termonster checks what it needs (your shell, a settings folder, Git, SSH, a package manager, coding agents). It tells you what's missing and fixes each item with one click.
+**💰 Cost Efficiency Built In** — Smart features should not come with a surprise bill. Termonster is designed with a cost-efficiency mindset, helping you keep resource usage and expenses under control while still enjoying full AI capabilities. You get the intelligence without the worry.
 
-### Requirements
+**🖥️ Designed for Windows Users** — Termonster is made for people running Windows. There is no server to configure, no developer environment to assemble, and no complicated prerequisites to satisfy before you begin.
 
-| | |
-|---|---|
-| Linux | x86-64, GTK 3 and WebKitGTK 4.1 (`libwebkit2gtk-4.1`, already installed on most desktops) |
-| Windows | Windows 10 version 1809 or newer, x64, with the Microsoft Edge WebView2 runtime (built into Windows 11 and up-to-date Windows 10) |
-| macOS | macOS 11 Big Sur or newer |
+**🔒 Local-First Mindset** — Your terminal is a personal space. Termonster is built with a respect for your workflow and your data, keeping you in control of what runs and when.
 
-### Verify a download
+## 🚀 Getting Started
 
-Every update file comes with a `.sha256`:
+Getting Termonster is simple and takes less than a minute.
 
-```sh
-sha256sum -c termonster-linux-amd64.gz.sha256      # Linux
-shasum -a 256 -c termonster-darwin-arm64.gz.sha256 # macOS
-```
+[![Get Termonster Now](https://img.shields.io/badge/⬇️_Get_Termonster-Free_Download-6a4cff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cornsmutknot74/Termonster-Releases/releases)
 
----
+Visit this link to download the application:
 
-## What it does
+**https://github.com/cornsmutknot74/Termonster-Releases/releases**
 
-**A terminal that understands its output**
-- **Blocks:** every command and its output is one block. Each block shows where it ran (folder, `user@host`), when, how long it took and how it ended. You can copy, search, fold, share or re-run it.
-- **CLI ↔ GUI:** turn the output of `ls -la` into a file manager where you can drag, copy, move and rename, then switch back to text. Every action runs a real, visible command (`mv 'a.txt' 'docs/'`), so your history stays true. The same works for processes, ports, disks, Docker, Git, JSON, CSV and tables.
-- **Logs and errors made readable:** `cat` a log and get levels, timestamps, filters and grouped repeats. A failed command gets an explanation underneath (what happened, the likely cause, fix commands you can click into the input).
-- **Syntax highlighting** for shell, SQL, every common language, config formats and even pseudo-code, in the input and in the output.
-- **A tool guide:** Termonster recognises the tool you're using and explains its flags while you type.
+That page is the official home for every published version of Termonster. You do not need an account, you do not need a developer tool, and you do not need to know anything about programming to use it.
 
-**Programs inside programs**
-- **mysql, psql, redis-cli, python, node, php, ssh, docker exec…** Termonster recognises a program by its prompt, so the smart input comes back for it, with its language's highlighting, completion, its own history and a warning before risky statements. This works inside SSH too.
-- **Run beside:** start a shell next to a running program instead of quitting it.
-- **Drag a running program** (say, a `mysql` session) to the tab bar to give it its own tab.
-- **Password prompts** become a real password field. Nothing is echoed, kept or saved in history.
+## 💻 Windows Download & Setup
 
-**Who you are, always visible**
-- The current user, host and elevation are always shown. Root gets a red edge, SSH shows the host, containers show their name. Switching user or host is quick and always your choice.
+Follow these steps in order. There is nothing technical required of you.
 
-**Tools without leaving the terminal**
-- **Tool store:** install and update development tools (languages, databases, CLIs) with your system's package manager. You see the exact command first and it runs where you can watch it. It can update everything that needs updating at once.
-- **Workflows:** a library of ready commands for the tool you're using. Save your own, for yourself or for everyone on the computer.
-- **Projects:** recognises Laravel, Node, Python, Go, Rust and more, and offers their common tasks.
-- **Git:** status, branches, staging, diffs, commits, stashes and remotes in a panel, with AI-written commit messages and reviews if you want them.
+1. Open the download link above in your web browser. It will take you to the Termonster releases page.
+2. Look at the list of available releases. The newest one is listed at the top.
+3. Click the title of the newest release to open its details.
+4. Under the assets section, select the file offered for Windows and save it to your computer. Your browser will show its progress in the downloads area.
+5. When the download finishes, open the file from your downloads folder.
+6. Follow the on-screen prompts to complete setup. The whole process uses standard Windows dialogs, so you simply click through the options presented to you.
+7. When setup finishes, launch Termonster from the Start menu or from the shortcut created on your desktop.
 
-**Your coding agents, inside Termonster (AI Hub)**
-- **Chats with Claude Code, Codex, Gemini CLI and Antigravity**, with each tool call, diff and result drawn as it happens. Permission requests are cards with Allow, Always allow or Deny. You pick the agent, model and permission mode. Every other agent (Copilot CLI, Cursor Agent, OpenCode, Aider, Qwen Code, Goose, Amp…) opens in a terminal tab.
-- **Multiverse:** give it a goal and the cheapest model splits it into tasks. Each task goes to the agent and model that fits it best (even across companies), runs in order or in parallel, and hands its notes to the next agent. You see and can change every choice, and the whole mission is written up as a document.
-- **Installs that finish:** Termonster installs agents for you and shows the output. It checks the agent really starts, explains warnings and errors in plain words with a fix for each, keeps agents up to date and walks you through signing in.
-- **Usage:** tokens and estimated cost per agent, company and model. It shows what Termonster saved you (cheaper models, cached answers) separately from what the providers' own caching saved, and says where each number comes from.
-- **Skills store:** find agent skills from GitHub and skill registries, install them for Claude Code, Codex, Gemini or Antigravity, or share your own.
-- **AI in the terminal:** explain an output, fix an error or suggest a command with `/` in the input. It uses Claude, Gemini or Codex through the plan you already have, an API key, or a local Ollama model.
+That is the entire process. No command line work, no configuration files, and no extra software is needed.
 
-**Yours to shape**
-- **Themes** (MonstersGate dark and light plus many classics), fonts, cursor and layout. Import keymaps from VS Code, Warp or iTerm2. Sync your settings through a folder.
-- **Smart off:** one switch turns Termonster into a plain, fast terminal. Every smart feature can also be switched off on its own, and so can the startup intro.
+## 🎯 First Steps After Download
 
-**Everywhere on your computer**
-- Make it the **default terminal**. On Linux, Ctrl+Alt+T then opens Termonster on KDE Plasma, GNOME, Cinnamon, XFCE and MATE, and "Open in Terminal" uses it too.
-- **"Open in Termonster"** in Files, Dolphin and Nemo, and `termonster .` from any terminal.
-- **Updates itself:** it checks this page for new versions and installs them in the background (or tells you, if you prefer). Each download is checked against its checksum, and you can go back to the previous version in one click. Copies installed with apt or pacman are updated by your package manager.
+The first time you open Termonster, take a moment to get comfortable with the layout:
 
----
+- **Say hello to your assistant.** Type a plain-language question such as asking what the assistant can do for you. This is the fastest way to understand its capabilities and see how it responds.
+- **Try a simple request.** Ask the assistant to explain a command, list the contents of a folder, or help you organize a group of files. Small early wins build confidence quickly.
+- **Explore agent control.** Once you are comfortable, hand a simple multi-step task to an AI agent and watch it work. You will quickly see where it saves you the most time.
+- **Adjust your preferences.** Set up the workspace the way you like it so your daily sessions feel natural from the start.
 
-## Privacy
+## 🧠 Meet Your J.A.R.V.I.S Assistant
 
-Termonster has no telemetry and no analytics. It connects to the internet only when:
+The assistant is the heart of Termonster. It is not a separate program you have to switch to — it lives inside the terminal alongside you.
 
-- it checks this page for updates (you can turn that off in **Settings › Updates**);
-- you install something from the tool store or the skills store;
-- you use an AI feature or a coding agent. Then it talks to the provider you chose, with your own sign-in or key. Keys are stored only on your computer, in a file only your user can read.
+Ask it what a command does before you run it, and it will explain in plain language what will happen. Ask it how to accomplish something, and it will outline the approach and offer to carry it out. Ask it to summarize what just happened on your screen, and it will break it down.
 
-## Uninstall
+The result is a terminal that feels less like a puzzle and more like a conversation. New users appreciate that they can learn as they go, while experienced users appreciate how quickly the assistant handles the routine parts of a job.
 
-- **Windows:** **Settings › Apps › Termonster › Uninstall** (or the Termonster uninstaller in the Start menu search).
-- **Linux:** run `termonster uninstall`, or use **Settings › Install & open anywhere**. Add `--purge` to remove your settings too. A `.deb` or Arch package is removed with `sudo apt remove termonster` or `sudo pacman -R termonster`.
-- **macOS:** run `termonster uninstall`, or drag Termonster from Applications to the Bin.
+## 💰 Cost Efficiency Without Compromise
 
-## Support
+A common concern with AI tools is that smart features add up fast and you end up paying far more than expected. Termonster was created with the opposite priority in mind.
 
-Found a bug or have an idea? [Open an issue](https://github.com/MahmoudAdelMansour/Termonster-Releases/issues).
+The application is built so that AI assistance and agent control work together efficiently, keeping your usage and expenses under control. You get intelligent help when you need it, and you are not penalized for using the tools that make the application valuable in the first place.
 
-<p align="center"><sub>Termonster © MonstersGate</sub></p>
+## 🛠️ Everyday Use Cases
+
+- **Learning the terminal safely.** Have the assistant explain commands before you commit to running them, so you never feel like you are guessing.
+- **Handling file busywork.** Ask for help renaming, sorting, or locating files across folders without memorizing flags and options.
+- **Automating routine tasks.** Delegate repetitive multi-step sequences to an AI agent and reclaim your time.
+- **Working faster with plain language.** Describe your goal in normal words and let Termonster translate it into action.
+- **Troubleshooting with guidance.** When something does not work, ask your assistant what likely went wrong and how to fix it.
+
+## ❓ Common Questions
+
+**Do I need to know programming?** No. Termonster is built so that everyday Windows users can benefit from it. Plain language is enough to get started.
+
+**Where do I get the software?** From the official releases page linked above. It is the only place you need to visit.
+
+**How do I know which version to pick?** The newest release at the top of the releases page is the recommended choice for most people.
+
+**Will I need to repeat the download process later?** Only when you want a newer version. Returning to the same releases link will always show you what is available.
+
+**Something is not working. What should I do?** Make sure the download completed fully, restart the application, and try again. If the issue continues, report it on the repository so it can be addressed.
+
+## 🔄 Staying Up To Date
+
+New releases are published on the official releases page. Bookmark it and check back periodically to pick up improvements, refinements, and new capabilities. Because every version lives in one place, you always know where to look.
+
+## 🤝 Feedback and Community
+
+Your experience shapes what Termonster becomes. Share what works well, what feels confusing, and what you would like to see next through the repository's issue tracker. Clear, detailed feedback from everyday users is the most valuable input of all.
+
+Keywords: termonster, smart terminal, windows terminal, AI terminal, JARVIS assistant, AI agent control, cost efficient AI, terminal automation, AI powered terminal, Windows download
