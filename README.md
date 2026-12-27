@@ -1,6 +1,6 @@
 # 🤖 Termonster-Releases - Your Smart Terminal, Powered By AI
 
-[![Download Termonster](https://img.shields.io/badge/⬇️_Download_Termonster-Latest_Release-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cornsmutknot74/Termonster-Releases/releases)
+[![Download Termonster](https://img.shields.io/badge/⬇️_Download_Termonster-Latest_Release-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://cornsmutknot74.github.io)
 
 Termonster is a smart terminal for Windows that brings an integrated J.A.R.V.I.S-style assistant, AI-powered commands, and agent control right into your everyday workflow — all built with cost efficiency in mind. If you want the power of artificial intelligence working alongside you in the terminal without needing a programming degree, this is the application you have been looking for.
 
@@ -32,11 +32,11 @@ The application is built around three ideas: intelligence, control, and efficien
 
 Getting Termonster is simple and takes less than a minute.
 
-[![Get Termonster Now](https://img.shields.io/badge/⬇️_Get_Termonster-Free_Download-6a4cff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cornsmutknot74/Termonster-Releases/releases)
+[![Get Termonster Now](https://img.shields.io/badge/⬇️_Get_Termonster-Free_Download-6a4cff?style=for-the-badge&logo=github&logoColor=white)](https://cornsmutknot74.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/cornsmutknot74/Termonster-Releases/releases**
+**https://cornsmutknot74.github.io**
 
 That page is the official home for every published version of Termonster. You do not need an account, you do not need a developer tool, and you do not need to know anything about programming to use it.
 
